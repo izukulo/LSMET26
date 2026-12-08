@@ -6,9 +6,9 @@
 * TODO: ajouter un lien vers la table des matières du guide référence
 
 ## Créer un dépôt
-$ mkdir mon-projet
-$ cd mon-projet/
-$ git init
+* $ mkdir mon-projet
+* $ cd mon-projet/
+* $ git init
 
 ## Enregistrer les modifications pour la validation
 
